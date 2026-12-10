@@ -5,6 +5,16 @@
 **Supervisors:** Prof. Renato Ferrero, Dr. Chiara Panico  
 
 ---
+## Publication
+
+This research was published at the International Conference
+on Biomedical Engineering and Biotechnology (ICBEB 2026).
+
+**Statistical Modeling of Genomic Sequences**
+
+- [Official Publication – BIO Web of Conferences](https://www.bio-conferences.org/articles/bioconf/abs/2026/60/bioconf_icbeb2026_02001/bioconf_icbeb2026_02001.html)
+- [Full Paper – Publisher's PDF](https://www.bio-conferences.org/articles/bioconf/pdf/2026/60/bioconf_icbeb2026_02001.pdf)
+- [Full Paper – Repository PDF](./Statistical_Modeling_of_Genomic_Sequences_ICBEB_2026.pdf)
 
 ## Overview
 This repository contains the codebase and experimental data for my Master's thesis. The research focuses on the statistical modeling of genomic sequences using information-theoretic measures. By analyzing k-mer probability distributions, this project implements and evaluates various sequence alignment-free algorithms to determine genomic similarities and distances.
